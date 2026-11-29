@@ -1,9 +1,9 @@
 cask "deckcraft" do
-    version "0.19.1"
+    version "0.20.0"
 
     on_macos do
-        url "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-macos-universal.dmg"
-        sha256 "a5233f28b031b74edc4a07df2a0068d43b82ccadfdac865f145765d28b2ce746"
+        url "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-macos-universal.dmg"
+        sha256 "e820ee8f0d4cf938de1e759607a45e6361111c938eca1491c796d5825d6ead86"
         app "DeckCraft.app"
         zap trash: [
             "~/Library/Application Support/DeckCraft",
@@ -12,13 +12,13 @@ cask "deckcraft" do
 
     on_linux do
         if Hardware::CPU.arm?
-            url "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-aarch64.AppImage"
-            sha256 "548200b8b1adf79c72860a40abe1c6f2d7f4189a4a9475668873b5732d8c4f00"
-            app_image "deckcraft-0.19.1-linux-aarch64.AppImage", target: "DeckCraft.AppImage"
+            url "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.AppImage"
+            sha256 "c56caa0b4f183a27f5efa0168a446faacb47867f5cb153ae709fdbdc2e771f46"
+            app_image "deckcraft-0.20.0-linux-aarch64.AppImage", target: "DeckCraft.AppImage"
         else
-            url "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-x86_64.AppImage"
-            sha256 "8295d0fb795bbd0c7ab8ae97cdf0993e1e6cf14d90aac35aab78b816dcdaa2fe"
-            app_image "deckcraft-0.19.1-linux-x86_64.AppImage", target: "DeckCraft.AppImage"
+            url "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.AppImage"
+            sha256 "55343fb3b2dcb1ffca35623b0f8321cdee59639edfad2c66a30bfba960058ed0"
+            app_image "deckcraft-0.20.0-linux-x86_64.AppImage", target: "DeckCraft.AppImage"
         end
         zap trash: [
             "~/.config/deckcraft",
