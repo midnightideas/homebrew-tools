@@ -1,9 +1,9 @@
 cask "lightcraft" do
-    version "0.21.1"
+    version "0.22.0"
 
     on_macos do
-        url "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-macos-universal.dmg"
-        sha256 "b70f46cac01390154c9adfa06822e6691b95fc270c507b0ed220a00dc588bb1e"
+        url "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-macos-universal.dmg"
+        sha256 "296583a9771d5c14525d32a43f70275699303a6910774f49f14e4dcaf31a8c24"
         app "LightCraft.app"
         zap trash: [
             "~/Library/Application Support/LightCraft",
@@ -12,13 +12,13 @@ cask "lightcraft" do
 
     on_linux do
         if Hardware::CPU.arm?
-            url "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-aarch64.AppImage"
-            sha256 "b446816baa6bc41501e9e705c6e757a859bc103a6348aec13e838cb376dc6e22"
-            app_image "lightcraft-0.21.1-linux-aarch64.AppImage", target: "LightCraft.AppImage"
+            url "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.AppImage"
+            sha256 "c2b0249c4923b0b0c9ad7d5d102cff13c9e6690c749b62d96709a28de145744f"
+            app_image "lightcraft-0.22.0-linux-aarch64.AppImage", target: "LightCraft.AppImage"
         else
-            url "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-x86_64.AppImage"
-            sha256 "c4212da22777a0000d9eb66c85b7865e9e9911f47a60207d7852b7c063ada8a9"
-            app_image "lightcraft-0.21.1-linux-x86_64.AppImage", target: "LightCraft.AppImage"
+            url "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.AppImage"
+            sha256 "ffcc2c93c821a49aea5daf3fe16e4925055d051889822e58ab115aee1aa381d3"
+            app_image "lightcraft-0.22.0-linux-x86_64.AppImage", target: "LightCraft.AppImage"
         end
         zap trash: [
             "~/.config/lightcraft",
