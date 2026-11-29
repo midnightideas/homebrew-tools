@@ -1,9 +1,9 @@
 cask "gridcraft" do
-    version "0.19.1"
+    version "0.20.0"
 
     on_macos do
-        url "https://github.com/storytold/gridcraft/releases/download/v0.19.1/gridcraft-0.19.1-macos-universal.dmg"
-        sha256 "d50165e78b8e35abbe68aa7c6f36c290023dec650d8aa797ac2347a930f6c197"
+        url "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-macos-universal.dmg"
+        sha256 "219bb77ca8dcd1a32d05db241c3ffef5dcfa263740c53dbdd44a235e4c59a098"
         app "GridCraft.app"
         zap trash: [
             "~/Library/Application Support/GridCraft",
@@ -12,13 +12,13 @@ cask "gridcraft" do
 
     on_linux do
         if Hardware::CPU.arm?
-            url "https://github.com/storytold/gridcraft/releases/download/v0.19.1/gridcraft-0.19.1-linux-aarch64.AppImage"
-            sha256 "f2ffccb29d0b7c37053fc7bd06bffbf4e2907cb2df2e4f593cf1dfd051e0bd5e"
-            app_image "gridcraft-0.19.1-linux-aarch64.AppImage", target: "GridCraft.AppImage"
+            url "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-linux-aarch64.AppImage"
+            sha256 "28444fb0f0ab3bc6e511abf53e15d38f442c53f1f77c740ea2d7c012deec34af"
+            app_image "gridcraft-0.20.0-linux-aarch64.AppImage", target: "GridCraft.AppImage"
         else
-            url "https://github.com/storytold/gridcraft/releases/download/v0.19.1/gridcraft-0.19.1-linux-x86_64.AppImage"
-            sha256 "5b1ce10ad6c7a2d389249dfd259010014a85fce1aa42c627fc4cda571671e221"
-            app_image "gridcraft-0.19.1-linux-x86_64.AppImage", target: "GridCraft.AppImage"
+            url "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-linux-x86_64.AppImage"
+            sha256 "1dbbf8f11a7a3af6dff2b7d094107a26e2ff2a5014d5fb9a9553707c0f1d2235"
+            app_image "gridcraft-0.20.0-linux-x86_64.AppImage", target: "GridCraft.AppImage"
         end
         zap trash: [
             "~/.config/gridcraft",
