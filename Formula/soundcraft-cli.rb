@@ -1,20 +1,20 @@
 class SoundcraftCli < Formula
     desc "Pro Tools-style digital audio workstation (CLI)."
     homepage "https://github.com/storytold/soundcraft"
-    version "0.20.1"
+    version "0.21.0"
 
     on_macos do
-        url "https://github.com/storytold/soundcraft/releases/download/v0.20.1/soundcraft-cli-0.20.1-macos-universal.zip"
-        sha256 "866fcbfe32179e6652159385b4f676ba756e1cadb88fac3e9173e9643f763b51"
+        url "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-cli-0.21.0-macos-universal.zip"
+        sha256 "8f765ae92917254b5231d75e89acf903f7258f23d1604305385fbe93efcdb6a7"
     end
 
     on_linux do
         if Hardware::CPU.arm?
-            url "https://github.com/storytold/soundcraft/releases/download/v0.20.1/soundcraft-0.20.1-linux-aarch64.tar.gz"
-            sha256 "93c6c6e5e37c0e57acea76201faacc777ed0f7b8fb8b86baaa71bb55cfd33dfd"
+            url "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-linux-aarch64.tar.gz"
+            sha256 "82959ccc812deb78e841d362047f18cd67318a54b3984c7aeb66508e52b6a9e5"
         else
-            url "https://github.com/storytold/soundcraft/releases/download/v0.20.1/soundcraft-0.20.1-linux-x86_64.tar.gz"
-            sha256 "caefcf85c4f1138717d592d31ce5be07f2fca616ec36d63fac6760cdefbe28a9"
+            url "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-linux-x86_64.tar.gz"
+            sha256 "865c004305f8704fc5568b94a28db6f6ce5c2809a0a3ce34a02f62c07fdacf98"
         end
     end
 
