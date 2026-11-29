@@ -1,9 +1,9 @@
 cask "designcraft" do
-    version "0.21.1"
+    version "0.22.0"
 
     on_macos do
-        url "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-macos-universal.dmg"
-        sha256 "9964d13556c7e0f03abf6f4ab20bde8a9d6c9db744d4d3cc6c67753862064f00"
+        url "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-macos-universal.dmg"
+        sha256 "46ad9c9826ec5915d4682d22b5add6dab96e34b4b1ae77bdaec2284412dd3443"
         app "DesignCraft.app"
         zap trash: [
             "~/Library/Application Support/DesignCraft",
@@ -12,13 +12,13 @@ cask "designcraft" do
 
     on_linux do
         if Hardware::CPU.arm?
-            url "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-aarch64.AppImage"
-            sha256 "513bef6d184c2e78330d26490be7f7c495504caaf88fa8b61490192a8fb03e79"
-            app_image "designcraft-0.21.1-linux-aarch64.AppImage", target: "DesignCraft.AppImage"
+            url "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.AppImage"
+            sha256 "edce6504ae81846c10c4a28533cde6539ff3484cf69fe767d011dad7835efbd9"
+            app_image "designcraft-0.22.0-linux-aarch64.AppImage", target: "DesignCraft.AppImage"
         else
-            url "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-x86_64.AppImage"
-            sha256 "bb08f639ca036da0d271aca1f1f4c9bd711415c4f7e085bc1bf42d7b1f6e0c03"
-            app_image "designcraft-0.21.1-linux-x86_64.AppImage", target: "DesignCraft.AppImage"
+            url "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.AppImage"
+            sha256 "f848d467e462c408dcab166d70f4c1b4a847cc0d2975e593441f03d752a7efa4"
+            app_image "designcraft-0.22.0-linux-x86_64.AppImage", target: "DesignCraft.AppImage"
         end
         zap trash: [
             "~/.config/designcraft",
