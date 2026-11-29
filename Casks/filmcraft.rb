@@ -1,9 +1,9 @@
 cask "filmcraft" do
-    version "0.20.1"
+    version "0.21.0"
 
     on_macos do
-        url "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-macos-universal.dmg"
-        sha256 "5722f0f21ca96583ee27dfd88bae23e0a4a6ab87862a6c00082c88c5c759e75e"
+        url "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-macos-universal.dmg"
+        sha256 "9dd295d4796fda61bdf1ee44486ee8ab937f78d972087902e06211009e7de48e"
         app "FilmCraft.app"
         zap trash: [
             "~/Library/Application Support/FilmCraft",
@@ -12,13 +12,13 @@ cask "filmcraft" do
 
     on_linux do
         if Hardware::CPU.arm?
-            url "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-aarch64.AppImage"
-            sha256 "487c1750281285de67f68752e1154332b08993c95aee2b4271e4164ec3c33365"
-            app_image "filmcraft-0.20.1-linux-aarch64.AppImage", target: "FilmCraft.AppImage"
+            url "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.AppImage"
+            sha256 "d359f8d38a2734b76ab1c20bf79e20cd1fae20ddc2ae8ae955330ecc770d319f"
+            app_image "filmcraft-0.21.0-linux-aarch64.AppImage", target: "FilmCraft.AppImage"
         else
-            url "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-x86_64.AppImage"
-            sha256 "4a25aecb2e9481b65e7353528bca9e4a8c5388dd55f1486ffe64502e08bdfa02"
-            app_image "filmcraft-0.20.1-linux-x86_64.AppImage", target: "FilmCraft.AppImage"
+            url "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.AppImage"
+            sha256 "3479b541325f0ceb6353a8322af85b6e4f14fe035f322190906f8d3cf8a3b9a5"
+            app_image "filmcraft-0.21.0-linux-x86_64.AppImage", target: "FilmCraft.AppImage"
         end
         zap trash: [
             "~/.local/share/filmcraft",
