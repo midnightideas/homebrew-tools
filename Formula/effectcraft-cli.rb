@@ -1,20 +1,20 @@
 class EffectcraftCli < Formula
     desc "After Effects-style motion graphics and compositing (CLI)."
     homepage "https://github.com/storytold/effectcraft"
-    version "0.25.1"
+    version "0.26.0"
 
     on_macos do
-        url "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-cli-0.25.1-macos-universal.zip"
-        sha256 "f498e407a82f6ba08067160025301e64723706efc45c963c495a0f7fed78c8ff"
+        url "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-cli-0.26.0-macos-universal.zip"
+        sha256 "07bab56824ada3801cefee396beb901b275196fcbe9da80dc967744dc1703a90"
     end
 
     on_linux do
         if Hardware::CPU.arm?
-            url "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-aarch64.tar.gz"
-            sha256 "a4a96c8db77030ab2b2c2418361aebef44edb29794b5c064b3b8c811e9eaa523"
+            url "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.tar.gz"
+            sha256 "4a91cf28ab393173e5fee65db7d83b35ca0bf7ac2fa9d1294217603d12973fce"
         else
-            url "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-x86_64.tar.gz"
-            sha256 "6f29ff7e0359909fe1dbf6fd3cfd8430a0362349b612c5eb2cfc8fee7b9e2760"
+            url "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.tar.gz"
+            sha256 "d176035efd5abb0a8b55e387504aa9cf71d00b4fbd562d20f68fadf6fec73757"
         end
     end
 
