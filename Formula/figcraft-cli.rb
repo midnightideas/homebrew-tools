@@ -1,20 +1,20 @@
 class FigcraftCli < Formula
     desc "Figma-style collaborative design and prototyping tool (CLI)."
     homepage "https://github.com/storytold/figcraft"
-    version "0.18.1"
+    version "0.19.0"
 
     on_macos do
-        url "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-cli-0.18.1-macos-universal.zip"
-        sha256 "87efbca334e0925fce328ede159faef2df781b2a167d573888044127bfd4b0de"
+        url "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-cli-0.19.0-macos-universal.zip"
+        sha256 "435a282994cbcdb35d6dfbf9d52e303fce7b3ab47ed21b8759723704d1a546e7"
     end
 
     on_linux do
         if Hardware::CPU.arm?
-            url "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-aarch64.tar.gz"
-            sha256 "b27dee10be5db50def03dee3be470bc2f9ce508be1690e75b4765354d2b89c88"
+            url "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.tar.gz"
+            sha256 "72bc333c62bfd53997e82a4e6ce01bbc309549b24c3da2345f48e6960eaac2e8"
         else
-            url "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-x86_64.tar.gz"
-            sha256 "8276d2ac55c6f77f7af3a411a9b00415d3feb0b59607a54523311340e653fc19"
+            url "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.tar.gz"
+            sha256 "fd640e7b3af81a5a8661c808f353ce4f0902d2e05af111f61af9e8d603433b60"
         end
     end
 
