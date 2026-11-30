@@ -1,20 +1,20 @@
 class PdfcraftCli < Formula
     desc "Acrobat-style PDF viewer and editor (CLI)."
     homepage "https://github.com/storytold/pdfcraft"
-    version "0.22.0"
+    version "0.23.0"
 
     on_macos do
-        url "https://github.com/storytold/pdfcraft/releases/download/v0.22.0/pdfcraft-cli-0.22.0-macos-universal.zip"
-        sha256 "d9b8a88070895e6d5ccf3cc53d1de353622b60bd8af993e1c3959b4be1caf0da"
+        url "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-cli-0.23.0-macos-universal.zip"
+        sha256 "1e520297cd49dd7f050ffda7ce013ee8627bdc849ab34f6d3447524b0772e33e"
     end
 
     on_linux do
         if Hardware::CPU.arm?
-            url "https://github.com/storytold/pdfcraft/releases/download/v0.22.0/pdfcraft-0.22.0-linux-aarch64.tar.gz"
-            sha256 "ce137726550158e22c887cb8f71001e3b29d1741aea7492e0f0ff49054e2fe03"
+            url "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-linux-aarch64.tar.gz"
+            sha256 "e8b6c48fe9d2651db5aa317d73292067b4f05eec4e2261773e814e2ca593abe6"
         else
-            url "https://github.com/storytold/pdfcraft/releases/download/v0.22.0/pdfcraft-0.22.0-linux-x86_64.tar.gz"
-            sha256 "a8993f9ee96e87accecf90af4226ff60a84b9e1787ae9fd8fa48ffe1396bc35e"
+            url "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-linux-x86_64.tar.gz"
+            sha256 "4ede3dbc965cb7c7a51392a838cef0551f1737b1d8a4b918e6d1bbd88374e4bc"
         end
     end
 
