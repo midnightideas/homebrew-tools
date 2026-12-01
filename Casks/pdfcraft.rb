@@ -1,9 +1,9 @@
 cask "pdfcraft" do
-    version "0.23.0"
+    version "0.23.1"
 
     on_macos do
-        url "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-macos-universal.dmg"
-        sha256 "e84c017796a4cfd48b4a6392ce20fe18742b8ccb9789c73cabf56d50d4fcab9e"
+        url "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-macos-universal.dmg"
+        sha256 "291fea632b2f1acecc9e8830ad6807a47a014f626c78aed5f06d99cbfad60fe1"
         app "PdfCraft.app"
         zap trash: [
             "~/Library/Application Support/PdfCraft",
@@ -13,13 +13,13 @@ cask "pdfcraft" do
 
     on_linux do
         if Hardware::CPU.arm?
-            url "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-linux-aarch64.AppImage"
-            sha256 "f6d431330c56c5e9f796810a0ee78fee4fc30b13256aeb41eea6fd57ecd13816"
-            app_image "pdfcraft-0.23.0-linux-aarch64.AppImage", target: "PdfCraft.AppImage"
+            url "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-aarch64.AppImage"
+            sha256 "a3c579907ce0fae247d1073c2256e8874b1115d131ff5bb15c9c8f48e9866777"
+            app_image "pdfcraft-0.23.1-linux-aarch64.AppImage", target: "PdfCraft.AppImage"
         else
-            url "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-linux-x86_64.AppImage"
-            sha256 "c5d3474aa214213c480deab0f611670789317b22dc308c1778037455fa68dfaa"
-            app_image "pdfcraft-0.23.0-linux-x86_64.AppImage", target: "PdfCraft.AppImage"
+            url "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.AppImage"
+            sha256 "381dbb3e499b137d08707fa57aa62c95ef8ef53ca286a4a408cb07a0c09de233"
+            app_image "pdfcraft-0.23.1-linux-x86_64.AppImage", target: "PdfCraft.AppImage"
         end
         zap trash: [
             "~/.config/pdfcraft",
