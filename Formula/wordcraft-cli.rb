@@ -1,20 +1,20 @@
 class WordcraftCli < Formula
     desc "Word-style word processor CLI for .docx files"
     homepage "https://github.com/storytold/wordcraft"
-    version "0.19.1"
+    version "0.20.1"
 
     on_macos do
-        url "https://github.com/storytold/wordcraft/releases/download/v0.19.1/wordcraft-cli-0.19.1-macos-universal.zip"
-        sha256 "f008db7e1dd3f81a4f9ba65d34358ed4da8e30ebf9191258bef3f7be2cc32c53"
+        url "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-cli-0.20.1-macos-universal.zip"
+        sha256 "939bcb44ba1530862e772e3733d99973206078add13b363b9db0d4f7c9d02f6d"
     end
 
     on_linux do
         if Hardware::CPU.arm?
-            url "https://github.com/storytold/wordcraft/releases/download/v0.19.1/wordcraft-0.19.1-linux-aarch64.tar.gz"
-            sha256 "63d8b2e020d241000b565b386cd05bba22d0b97c484b5f11c09cc631e51749ca"
+            url "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-aarch64.tar.gz"
+            sha256 "88143a81ffb190cf7885ad14cb441e06d9bc749c20f673cc01195e5782391683"
         else
-            url "https://github.com/storytold/wordcraft/releases/download/v0.19.1/wordcraft-0.19.1-linux-x86_64.tar.gz"
-            sha256 "ec8d8cc2b9204ac03d1380cec910defdf2e8850d93e9b87d6184eafef61968b4"
+            url "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-x86_64.tar.gz"
+            sha256 "346ef3944f238783afbaff5eb4f48cda1a01a2429505b3b4104a5b40eeb8cfb2"
         end
     end
 
