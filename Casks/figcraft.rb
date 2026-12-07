@@ -1,9 +1,9 @@
 cask "figcraft" do
-    version "0.19.0"
+    version "0.20.0"
 
     on_macos do
-        url "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-macos-universal.dmg"
-        sha256 "42310e6653ed43124a167a566e43a0837897579f008276323eda62ab4a51448e"
+        url "https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-macos-universal.dmg"
+        sha256 "862249c3c6b1a814bd901e6d57275029324b84aa10175e4ed9b040e75d73887e"
         app "FigCraft.app"
         zap trash: [
             "~/Library/Application Support/FigCraft",
@@ -12,13 +12,13 @@ cask "figcraft" do
 
     on_linux do
         if Hardware::CPU.arm?
-            url "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.AppImage"
-            sha256 "eac02874f85cc8b4325948a3aa2d954be994d8c8cb594a58536f09f57ff8e716"
-            app_image "figcraft-0.19.0-linux-aarch64.AppImage", target: "FigCraft.AppImage"
+            url "https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-linux-aarch64.AppImage"
+            sha256 "518829d197902e59a4f76ac6da1b12e78a2fb28793c1c995214412b3ce8bc7d9"
+            app_image "figcraft-0.20.0-linux-aarch64.AppImage", target: "FigCraft.AppImage"
         else
-            url "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.AppImage"
-            sha256 "3bf567cdb376cca02ad813fe7b0bb7564e2d14eb94ffa9f87fed588e791d5b51"
-            app_image "figcraft-0.19.0-linux-x86_64.AppImage", target: "FigCraft.AppImage"
+            url "https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-linux-x86_64.AppImage"
+            sha256 "eea8dcd11f767ec2ac9a302721cb88228fd3341d855c978e2b88ff197d444c08"
+            app_image "figcraft-0.20.0-linux-x86_64.AppImage", target: "FigCraft.AppImage"
         end
         zap trash: [
             "~/.config/FigCraft",
