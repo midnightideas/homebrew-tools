@@ -1,9 +1,9 @@
 cask "wordcraft" do
-    version "0.20.1"
+    version "0.20.2"
 
     on_macos do
-        url "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-macos-universal.dmg"
-        sha256 "7729c6a2e8bcdd959193f4ad31e5489b98eec1835996518d132fa83436f86d0f"
+        url "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-macos-universal.dmg"
+        sha256 "51e4acf47bb1bf7e52dddb92daab16624b34a36ffbd474a85c43243f9a907362"
         app "WordCraft.app"
         zap trash: [
             "~/Library/Application Support/WordCraft",
@@ -12,13 +12,13 @@ cask "wordcraft" do
 
     on_linux do
         if Hardware::CPU.arm?
-            url "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-aarch64.AppImage"
-            sha256 "195ae1f038d7aa84efd3458d765e7ff9f24ff6c7c1239194a2ccf261ca59e2b2"
-            app_image "wordcraft-0.20.1-linux-aarch64.AppImage", target: "WordCraft.AppImage"
+            url "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-aarch64.AppImage"
+            sha256 "cbc851fd51869ee57a9d3f577bc36ea18dd1e567ce8b6fcba8a5ed815a117bb5"
+            app_image "wordcraft-0.20.2-linux-aarch64.AppImage", target: "WordCraft.AppImage"
         else
-            url "https://github.com/storytold/wordcraft/releases/download/v0.20.1/wordcraft-0.20.1-linux-x86_64.AppImage"
-            sha256 "4937537f356aac2b9948db95c91e33e6e64d50c4cbd9adf7f1afa088d77f4fc0"
-            app_image "wordcraft-0.20.1-linux-x86_64.AppImage", target: "WordCraft.AppImage"
+            url "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.AppImage"
+            sha256 "d93a0786df18ccf1721329fb8f7ce6e8e5b55b69183030e2f807587cbea7f490"
+            app_image "wordcraft-0.20.2-linux-x86_64.AppImage", target: "WordCraft.AppImage"
         end
         zap trash: [
             "~/.config/wordcraft",
