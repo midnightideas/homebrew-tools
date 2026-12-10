@@ -1,20 +1,20 @@
 class PhotocraftCli < Formula
     desc "Photoshop-style raster image editor (CLI)."
     homepage "https://github.com/storytold/photocraft"
-    version "0.24.2"
+    version "0.24.4"
 
     on_macos do
-        url "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-cli-0.24.2-macos-universal.zip"
-        sha256 "4fef8d7f704838a402cf236b46eacf860bcf2274c68dc71d9c6b5691cad6954f"
+        url "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-cli-0.24.4-macos-universal.zip"
+        sha256 "1d9096c43edf85e2b039dc4fefa22ebe38e2e82eab4e9713f7ea1e2d4b7e7751"
     end
 
     on_linux do
         if Hardware::CPU.arm?
-            url "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-aarch64.tar.gz"
-            sha256 "ef0db69c752ad2485f39acfae181a8ebc7315742867764e4cc54bac34ff11b77"
+            url "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-linux-aarch64.tar.gz"
+            sha256 "86d2bbedeaef9adf3ac91459baf2a008b3fe0c82a49c376ef6b8d65a837dcdcb"
         else
-            url "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-x86_64.tar.gz"
-            sha256 "ec4dd0d51abbe89921ceea5af77e6d14f1799ecbac081df30d0eb43670a1276b"
+            url "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-linux-x86_64.tar.gz"
+            sha256 "fccac1da4b04a7e851b205a8dab3c0b7e5ff86dbea2d9a94f361feedb88c5973"
         end
     end
 
