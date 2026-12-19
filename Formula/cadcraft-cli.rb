@@ -1,20 +1,20 @@
 class CadcraftCli < Formula
     desc "AutoCAD-style 2D/3D CAD application (CLI)."
     homepage "https://github.com/storytold/cadcraft"
-    version "0.21.0"
+    version "0.22.1"
 
     on_macos do
-        url "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-cli-0.21.0-macos-universal.zip"
-        sha256 "18419d96cc384c04c1939c35e3e73fd1958f195440a36d67004469122ff4b202"
+        url "https://github.com/storytold/cadcraft/releases/download/v0.22.1/cadcraft-cli-0.22.1-macos-universal.zip"
+        sha256 "30d12d48a84a1551c99e2b67d4ab0bcd45c612ffc29da9e4e70206cdf4cdba29"
     end
 
     on_linux do
         if Hardware::CPU.arm?
-            url "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-aarch64.tar.gz"
-            sha256 "30bef41575004048383aaa0c41009aadc2413dc34ae816d288262d5fb3a515f7"
+            url "https://github.com/storytold/cadcraft/releases/download/v0.22.1/cadcraft-0.22.1-linux-aarch64.tar.gz"
+            sha256 "c76d5a5e0151a4beda1fc8464d54de926928a5241eb824a2f3d061ce1140baf9"
         else
-            url "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.tar.gz"
-            sha256 "b636a7e7e5a417f3f3425167013b848a9829b961f21372603654a5523524dff4"
+            url "https://github.com/storytold/cadcraft/releases/download/v0.22.1/cadcraft-0.22.1-linux-x86_64.tar.gz"
+            sha256 "591a1f8041c3142cabd25849e2771823ba9490b6f6a485b18eb8595e5c36cd2b"
         end
     end
 
