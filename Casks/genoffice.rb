@@ -1,14 +1,14 @@
 cask "genoffice" do
-    version "0.14.953"
+    version "0.14.1121"
 
     on_macos do
         on_arm do
-            url "https://github.com/genspark-ai/genoffice/releases/download/v0.14.953/GenOffice-0.14.953-arm64.dmg"
-            sha256 "592e028a9b363f6ff1b11b145d924a417452fb7df0b4b0ca4e4053cc59775cda"
+            url "https://github.com/genspark-ai/genoffice/releases/download/v0.14.1121/GenOffice-0.14.1121-arm64.dmg"
+            sha256 "0575abcf78ac6df0d52b8b2d8609d7dcfc305e49ea08abce028a29fbd0b0bf21"
         end
         on_intel do
-            url "https://github.com/genspark-ai/genoffice/releases/download/v0.14.953/GenOffice-0.14.953.dmg"
-            sha256 "b32aae189592a7721afd2399455302e5cf7e7c9b6a96973101269440d5c4cdd1"
+            url "https://github.com/genspark-ai/genoffice/releases/download/v0.14.1121/GenOffice-0.14.1121.dmg"
+            sha256 "26ce8e910a211c983a300950a955bcf8f0a88b2a9e0e482af8a237e9a590c98d"
         end
         app "GenOffice.app"
         zap trash: [
@@ -20,9 +20,9 @@ cask "genoffice" do
 
     on_linux do
         depends_on arch: :x86_64
-        url "https://github.com/genspark-ai/genoffice/releases/download/v0.14.953/GenOffice-0.14.953.AppImage"
-        sha256 "36b6d415847e996ce6b54ff193f57464f42a012ca50cb91cf6626eb2b550bf53"
-        app_image "GenOffice-0.14.953.AppImage", target: "GenOffice.AppImage"
+        url "https://github.com/genspark-ai/genoffice/releases/download/v0.14.1121/GenOffice-0.14.1121.AppImage"
+        sha256 "abd5d99dcff1fc7ab354b447b8699b80ff7be9f607b9ab32a97076f091395355"
+        app_image "GenOffice-0.14.1121.AppImage", target: "GenOffice.AppImage"
         zap trash: [
             "~/.config/GenOffice",
             "~/.cache/GenOffice",
