@@ -1,20 +1,20 @@
 class VectorcraftCli < Formula
     desc "Illustrator-style vector editor (CLI)."
     homepage "https://github.com/storytold/vectorcraft"
-    version "0.25.3"
+    version "0.26.0"
 
     on_macos do
-        url "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-cli-0.25.3-macos-universal.zip"
-        sha256 "b5ade5891b24b27aed8a4f854d8a06fe95c24c2031d334a6e579f82bd0fc3631"
+        url "https://github.com/storytold/vectorcraft/releases/download/v0.26.0/vectorcraft-cli-0.26.0-macos-universal.zip"
+        sha256 "10a773d0fe76f002b8636823c1a4b1018235e650273530e0c2fe3c782de72b0e"
     end
 
     on_linux do
         if Hardware::CPU.arm?
-            url "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-linux-aarch64.tar.gz"
-            sha256 "1a6870e40c46d8ba08aa9fb3a9bf5ba0e7ae826dc43269b8a72a013fa3292b22"
+            url "https://github.com/storytold/vectorcraft/releases/download/v0.26.0/vectorcraft-0.26.0-linux-aarch64.tar.gz"
+            sha256 "1fe0ce226ff060a694762975246077a7e8f7aa31dd84241a8fd81adcc60417bc"
         else
-            url "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-linux-x86_64.tar.gz"
-            sha256 "e7c331b266273792843144bbbda589ad95cdbcb79c210ff33d5e10ff353995f1"
+            url "https://github.com/storytold/vectorcraft/releases/download/v0.26.0/vectorcraft-0.26.0-linux-x86_64.tar.gz"
+            sha256 "46af105429dbf799e1150123ed19e40c546ecfe2a77a9b790a29b7438ce48691"
         end
     end
 
