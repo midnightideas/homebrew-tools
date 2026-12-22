@@ -1,9 +1,9 @@
 cask "vectorcraft" do
-    version "0.26.0"
+    version "0.27.0"
 
     on_macos do
-        url "https://github.com/storytold/vectorcraft/releases/download/v0.26.0/vectorcraft-0.26.0-macos-universal.dmg"
-        sha256 "45f16c11365922be0c412cbf7203aec4b8730dd5a0d0d83664ed3ad3bd7e44fb"
+        url "https://github.com/storytold/vectorcraft/releases/download/v0.27.0/vectorcraft-0.27.0-macos-universal.dmg"
+        sha256 "7a6e45b3fe405626eedc7410525520034ab9d38d00c7cbfc7d8f9a8445737f52"
         app "VectorCraft.app"
         zap trash: [
             "~/Library/Application Support/VectorCraft",
@@ -12,13 +12,13 @@ cask "vectorcraft" do
 
     on_linux do
         if Hardware::CPU.arm?
-            url "https://github.com/storytold/vectorcraft/releases/download/v0.26.0/vectorcraft-0.26.0-linux-aarch64.AppImage"
-            sha256 "9829352f1dec617d99e179c55bb21d657f7b0cebead2c5f8c5aaeb0d4c0e711e"
-            app_image "vectorcraft-0.26.0-linux-aarch64.AppImage", target: "VectorCraft.AppImage"
+            url "https://github.com/storytold/vectorcraft/releases/download/v0.27.0/vectorcraft-0.27.0-linux-aarch64.AppImage"
+            sha256 "2c0b291e2a383297cfddca3b6db10f19ba1466b3106a49f825319fd6232eeec9"
+            app_image "vectorcraft-0.27.0-linux-aarch64.AppImage", target: "VectorCraft.AppImage"
         else
-            url "https://github.com/storytold/vectorcraft/releases/download/v0.26.0/vectorcraft-0.26.0-linux-x86_64.AppImage"
-            sha256 "91aafaa78d57a5bf69d249981e6bb2ab3c0e4796fe278945694ab2cdf649c558"
-            app_image "vectorcraft-0.26.0-linux-x86_64.AppImage", target: "VectorCraft.AppImage"
+            url "https://github.com/storytold/vectorcraft/releases/download/v0.27.0/vectorcraft-0.27.0-linux-x86_64.AppImage"
+            sha256 "1f99cde635864649b166400591ef5a98af1617a879666b5a85f359b090fc5f25"
+            app_image "vectorcraft-0.27.0-linux-x86_64.AppImage", target: "VectorCraft.AppImage"
         end
         zap trash: [
             "~/.config/vectorcraft",
