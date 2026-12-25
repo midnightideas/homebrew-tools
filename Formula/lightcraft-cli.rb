@@ -1,20 +1,20 @@
 class LightcraftCli < Formula
     desc "Lightroom-style photo library and raw development (CLI)."
     homepage "https://github.com/storytold/lightcraft"
-    version "0.23.0"
+    version "0.24.0"
 
     on_macos do
-        url "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-cli-0.23.0-macos-universal.zip"
-        sha256 "bfbc70891314a1f6486d23c1e2f0264d3b6b294cd0531041be4097fadc76b0ba"
+        url "https://github.com/storytold/lightcraft/releases/download/v0.24.0/lightcraft-cli-0.24.0-macos-universal.zip"
+        sha256 "86146f61052007796b433d8e8e06a5de44379bbfa70c9699af7afe283fcfad53"
     end
 
     on_linux do
         if Hardware::CPU.arm?
-            url "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-aarch64.tar.gz"
-            sha256 "16a5f003f32078f1d626a979689ddf0346c09ea2f4ee377228dac57d1f6f65d5"
+            url "https://github.com/storytold/lightcraft/releases/download/v0.24.0/lightcraft-0.24.0-linux-aarch64.tar.gz"
+            sha256 "74c41413b6868378f25ba60af743db70a5c0ebb4d58be9f97b0e8441b02e0cc9"
         else
-            url "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-x86_64.tar.gz"
-            sha256 "228e148d98f8efc39ff762b5266d44aea65a302778018f871b617c5ce017f16b"
+            url "https://github.com/storytold/lightcraft/releases/download/v0.24.0/lightcraft-0.24.0-linux-x86_64.tar.gz"
+            sha256 "d350154b80d9f28b03f3f7df3d3d252c425a5934005fcee23aed6d1609739f87"
         end
     end
 
