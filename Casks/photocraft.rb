@@ -1,9 +1,9 @@
 cask "photocraft" do
-    version "0.24.6"
+    version "0.25.0"
 
     on_macos do
-        url "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-macos-universal.dmg"
-        sha256 "27374a348493300059273cac4b8f62ddc2d732b946b90bec42820eb6f80f2117"
+        url "https://github.com/storytold/photocraft/releases/download/v0.25.0/photocraft-0.25.0-macos-universal.dmg"
+        sha256 "d12736c12a3a2b8b6631437cef6f0317d7451f70b9eac14d2d82d95f8fe93c37"
         app "PhotoCraft.app"
         zap trash: [
             "~/Library/Application Support/Photocraft",
@@ -12,13 +12,13 @@ cask "photocraft" do
 
     on_linux do
         if Hardware::CPU.arm?
-            url "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.AppImage"
-            sha256 "8a06033d0af3b3415565b05b4faa531b386301dc3454eb9b68e73825f921f840"
-            app_image "photocraft-0.24.6-linux-aarch64.AppImage", target: "PhotoCraft.AppImage"
+            url "https://github.com/storytold/photocraft/releases/download/v0.25.0/photocraft-0.25.0-linux-aarch64.AppImage"
+            sha256 "084f72297f5b5dea5f55642f0640642eeca042f76a7e3341c200db9b86b5e6dc"
+            app_image "photocraft-0.25.0-linux-aarch64.AppImage", target: "PhotoCraft.AppImage"
         else
-            url "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-x86_64.AppImage"
-            sha256 "997155e6c0eeec84b90011f5d2e409414d730b9e62dc17b203ffb18edcb899fa"
-            app_image "photocraft-0.24.6-linux-x86_64.AppImage", target: "PhotoCraft.AppImage"
+            url "https://github.com/storytold/photocraft/releases/download/v0.25.0/photocraft-0.25.0-linux-x86_64.AppImage"
+            sha256 "0df75b78da252b2f184d140d2aef1b9c392330105d2296c39889fabb0663d3db"
+            app_image "photocraft-0.25.0-linux-x86_64.AppImage", target: "PhotoCraft.AppImage"
         end
         zap trash: [
             "~/.config/photocraft",
